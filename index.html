@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian National Anthem</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+            padding: 50px;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            display: inline-block;
+            border-top: 10px solid #FF9933; /* Saffron */
+            border-bottom: 10px solid #138808; /* Green */
+        }
+        h1 {
+            color: #000080; /* Navy Blue */
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.8;
+            color: #333;
+        }
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Alphabet Learning</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+        body {
+            background: radial-gradient(circle at center, #87CEEB, #1E90FF);
+            font-family: 'Fredoka One', cursive, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #FFFFE0;
+            font-size: 3em;
+            text-shadow: 3px 3px 0px #FF4500, 5px 5px 10px rgba(0,0,0,0.4);
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-bottom: 50px;
+        }
+
+        .card {
+            background: linear-gradient(145deg, #ffffff, #f0f0f0);
+            border-radius: 25px;
+            padding: 20px;
+            box-shadow: 0px 10px 0px #cccccc, 0px 15px 15px rgba(0,0,0,0.2);
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            position: relative;
+            top: 0;
+            border: 4px solid white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card:nth-child(4n+1) { border-color: #FF5733; box-shadow: 0px 10px 0px #C70039; }
+        .card:nth-child(4n+2) { border-color: #FFC300; box-shadow: 0px 10px 0px #FF5733; }
+        .card:nth-child(4n+3) { border-color: #DAF7A6; box-shadow: 0px 10px 0px #33FF57; }
+        .card:nth-child(4n+4) { border-color: #33FFFFC; box-shadow: 0px 10px 0px #3380FF; }
+
+        .card:active {
+            top: 10px;
+            box-shadow: 0px 0px 0px transparent;
+        }
+
+        .letter {
+            font-size: 4em;
+            margin: 0;
+            line-height: 1;
+            background: -webkit-linear-gradient(#FFD700, #FF4500);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(2px 2px 1px rgba(0,0,0,0.2));
+        }
+
+        .word {
+            font-size: 1.5em;
+            color: #333;
+            margin: 10px 0;
+            text-transform: uppercase;
+        }
+
+        .emoji-container {
+            font-size: 5em;
+            margin-top: 10px;
+            filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.2));
+        }
+    </style>
+</head>
+<body>
+
+    <h1>✨ Learn the Alphabet ✨</h1>
+    <div class="container" id="alphabet-container"></div>
+
+    <script>
+        // Notice the "songLink" property added to every letter.
+        // You MUST replace "YOUR_LINK_HERE" with the actual web address of your MP3 files.
+        const alphabetData = [
+            { letter: "A", word: "Apple", emoji: "🍎", songLink: "YOUR_LINK_HERE_FOR_A.mp3" },
+            { letter: "B", word: "Ball", emoji: "⚽", songLink: "YOUR_LINK_HERE_FOR_B.mp3" },
+            { letter: "C", word: "Cat", emoji: "🐱", songLink: "YOUR_LINK_HERE_FOR_C.mp3" },
+            { letter: "D", word: "Dog", emoji: "🐶", songLink: "YOUR_LINK_HERE_FOR_D.mp3" },
+            { letter: "E", word: "Elephant", emoji: "🐘", songLink: "YOUR_LINK_HERE_FOR_E.mp3" },
+            { letter: "F", word: "Fish", emoji: "🐟", songLink: "YOUR_LINK_HERE_FOR_F.mp3" },
+            { letter: "G", word: "Goat", emoji: "🐐", songLink: "YOUR_LINK_HERE_FOR_G.mp3" },
+            { letter: "H", word: "House", emoji: "🏠", songLink: "YOUR_LINK_HERE_FOR_H.mp3" },
+            { letter: "I", word: "Ice cream", emoji: "🍦", songLink: "YOUR_LINK_HERE_FOR_I.mp3" },
+            { letter: "J", word: "Jug", emoji: "🏺", songLink: "YOUR_LINK_HERE_FOR_J.mp3" },
+            { letter: "K", word: "Kite", emoji: "🪁", songLink: "YOUR_LINK_HERE_FOR_K.mp3" },
+            { letter: "L", word: "Lion", emoji: "🦁", songLink: "YOUR_LINK_HERE_FOR_L.mp3" },
+            { letter: "M", word: "Monkey", emoji: "🐒", songLink: "YOUR_LINK_HERE_FOR_M.mp3" },
+            { letter: "N", word: "Nest", emoji: "🪺", songLink: "YOUR_LINK_HERE_FOR_N.mp3" },
+            { letter: "O", word: "Orange", emoji: "🍊", songLink: "YOUR_LINK_HERE_FOR_O.mp3" },
+            { letter: "P", word: "Parrot", emoji: "🦜", songLink: "YOUR_LINK_HERE_FOR_P.mp3" },
+            { letter: "Q", word: "Queen", emoji: "👑", songLink: "YOUR_LINK_HERE_FOR_Q.mp3" },
+            { letter: "R", word: "Rabbit", emoji: "🐰", songLink: "YOUR_LINK_HERE_FOR_R.mp3" },
+            { letter: "S", word: "Sun", emoji: "☀️", songLink: "YOUR_LINK_HERE_FOR_S.mp3" },
+            { letter: "T", word: "Tiger", emoji: "🐯", songLink: "YOUR_LINK_HERE_FOR_T.mp3" },
+            { letter: "U", word: "Umbrella", emoji: "☂️", songLink: "YOUR_LINK_HERE_FOR_U.mp3" },
+            { letter: "V", word: "Van", emoji: "🚐", songLink: "YOUR_LINK_HERE_FOR_V.mp3" },
+            { letter: "W", word: "Watch", emoji: "⌚", songLink: "YOUR_LINK_HERE_FOR_W.mp3" },
+            { letter: "X", word: "Xylophone", emoji: "🎵", songLink: "YOUR_LINK_HERE_FOR_X.mp3" },
+            { letter: "Y", word: "Yak", emoji: "🐂", songLink: "YOUR_LINK_HERE_FOR_Y.mp3" },
+            { letter: "Z", word: "Zebra", emoji: "🦓", songLink: "YOUR_LINK_HERE_FOR_Z.mp3" }
+        ];
+
+        const container = document.getElementById('alphabet-container');
+        let currentAudio = null;
+
+        alphabetData.forEach(item => {
+            const card = document.createElement('div');
+            card.className = 'card';
+            
+            card.innerHTML = `
+                <h2 class="letter">${item.letter}</h2>
+                <div class="word">${item.word}</div>
+                <div class="emoji-container">${item.emoji}</div>
+            `;
+
+            card.addEventListener('click', () => {
+                // Stop any currently playing song
+                if (currentAudio) {
+                    currentAudio.pause();
+                    currentAudio.currentTime = 0;
+                }
+
+                // Play the new song from the web link
+                if(item.songLink !== "YOUR_LINK_HERE_FOR_" + item.letter + ".mp3") {
+                    currentAudio = new Audio(item.songLink);
+                    currentAudio.play().catch(e => console.log("Audio link is invalid or missing."));
+                } else {
+                    alert("Please add the web link for the " + item.letter + " song in the code!");
+                }
+
+                // Animation
+                card.style.transform = 'scale(1.1)';
+                setTimeout(() => { card.style.transform = 'scale(1)'; }, 200);
+            });
+
+            container.appendChild(card);
+        });
+    </script>
+</body>
+</html>
